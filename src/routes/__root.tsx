@@ -75,21 +75,25 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
-    ],
+      // Each content route, / included, sets its own head(). Never add og:image or
+      // twitter:image here: every page without its own would inherit the root's preview image.
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { title: "RICE Prioritization Tool" },
+        {
+          name: "description",
+          content: "Calculate RICE scores, compare product features, and rank your backlog by priority.",
+        },
+        { name: "author", content: "RICE Prioritization Tool" },
+        { property: "og:title", content: "RICE Prioritization Tool" },
+        {
+          property: "og:description",
+          content: "Calculate RICE scores, compare product features, and rank your backlog by priority.",
+        },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary" },
+      ],
     links: [
       {
         rel: "stylesheet",

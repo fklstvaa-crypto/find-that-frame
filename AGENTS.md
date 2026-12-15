@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- Keep the RICE application in `docs/index.html`, copy that identical file to `public/rice/index.html` for Preview, and leave the root route as only an embed; this avoids duplicate implementations and lets GitHub Pages serve `/docs` without a build.
